@@ -1,0 +1,8 @@
+.git
+.github
+frontend/node_modules
+node_modules
+target
+src/main/resources/static
+.DS_Store
+*.log

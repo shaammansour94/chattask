@@ -1,0 +1,7 @@
+target/
+node_modules/
+frontend/node_modules/
+src/main/resources/static/
+.DS_Store
+.env
+*.log
